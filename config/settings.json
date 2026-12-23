@@ -1,0 +1,7 @@
+{
+  "interval_seconds": 2,
+  "sample_seconds": 0.4,
+  "top_processes": 8,
+  "history_length": 60,
+  "log_level": "INFO"
+}
